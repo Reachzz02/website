@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agenda</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(img/Children.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 40px;
+}
+
+.time{
+    font-size: 15px;
+    text-align: center;
+}
+
+.program{
+    margin-left: 50px;
+}
+
+h1{
+    font-family: "CADT";
+    color: #040c3f;
+    font-size: 30px;
+}
+
+span{
+    width: bold;
+}
+
+.name{
+    font-family: "Bayon";
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    vertical-align: middle; 
+}
+
+td.time {
+    text-align: center;      
+    white-space: nowrap;     
+    font-weight: bold;
+    color: #2563eb;
+    width: 120px;            
+}
+
+td.Program {
+    text-align: left;        
+}
+
+h2{
+    text-align: center;
+    font-size: 30px;
+}
+strong{
+    font-size: 20px;
+}
+
+.lang-switch {
+    text-align: right;
+    margin-bottom: 10px;
+}
+
+.lang-switch button {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    background: linear-gradient(45deg,rgb(100, 196, 255),rgb(159, 225, 172));
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.lang-switch button:hover {
+    background: #1e40af;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background: linear-gradient(45deg,rgb(100, 196, 255),rgb(159, 225, 172));
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px #ffffff;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #2563eb;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+        background-color: #f1f5ff;
+    }
+
+.map h2{
+    display: grid;
+    justify-content: center;
+    color: #0011ff;
+}
+.footer {
+    border-radius: 30px;
+    width: 100%;
+    height: 250px;
+}
+
+.footer iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.khmer {
+    font-family: "Bayon", "Suwannaphum", Arial, sans-serif;
+}
+@font-face {
+    font-family: "CADT";
+    src: url(font/CADTMonoDisplay-Regular.ttf);
+}
+@font-face {
+    font-family: "Bayon";
+    src: url(font/Bayon-Regular.ttf);
+}
+</style>
+</head>
+
+<body>
+
+<div class="lang-switch">
+    <button onclick="setLang('en')">EN</button>
+    <button onclick="setLang('kh')">ខ្មែរ</button>
+</div>
+
+<div class="container">
+    <h1>CADT</h1>
+        <div class="name">បណ្ឌិត្យសភា​បច្ចេកវិទ្យា​ឌីជីថល​កម្ពុជា</div>
+    <h2 data-en="Agenda" data-kh="កម្មវិធី">Agenda</h2>
+
+    <p>
+        <strong data-en="Venue:" data-kh="ទីកន្លែង៖">Venue:</strong>
+        <span data-en="Sre Pring Primary School (Kampot Province)🏫" data-kh="សាលាបឋមសិក្សាស្រែព្រីង​ (ខេត្ត កំពត)🏫">
+            Sre Pring Primary School (Kampot Province)
+        </span>
+    </p>
+
+    <table>
+        <thead>
+            <tr>
+                <th class="time" data-en="Time" data-kh="ម៉ោង">Time</th>
+                <th data-en="Program" data-kh="កម្មវិធី">Program</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tbody>
+    <tr>
+        <td class="time">04:30AM</td>
+        <td class="Program"
+            data-en="Gathering at Eden Garden"
+            data-kh="ជួបជុំគ្នានៅ Eden Garden (ចំណតឡានក្រុង)">
+            Gathering at Eden Garden
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">05:00AM</td>
+        <td class="Program"
+            data-en="Departure from Phnom Penh to Kampot"
+            data-kh="ចេញដំណើរពីរាជធានីភ្នំពេញ ទៅកាន់ខេត្តកំពត">
+            Departure from Phnom Penh to Kampot
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">07:30AM</td>
+        <td class="Program"
+            data-en="Have Breakfast at DGREEN Coffee & Restaurant "
+            data-kh="ទទួលទានអាហារពេលព្រឹកនៅDGREEN Coffee & Restaurant">
+            Have Breakfast at DGREEN Coffee & Restaurant
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">09:00AM</td>
+        <td class="Program"
+            data-en="Arrived at Sre Pring Primary School"
+            data-kh="ទៅដល់សាលាបឋមសិក្សាស្រែព្រីង">
+            Arrived at Sre Pring Primary School 
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">09:10AM</td>
+        <td class="Program"
+            data-en="National Anthem "
+            data-kh="គោរពទង់ជាតិនៃព្រះរាជាណាចក្រកម្ពុជា និង សម្រួមដើម្បីគោរពវិញ្ញាណក្ខន្ធរបស់វីរ:កងទ័ពដែលលះបង់ជីវិតក្នុងសមរភូមិ">
+            National anthem 
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">09:20AM - 09:30AM</td>
+        <td class="Program"
+            data-en="Opening Remarked by school principle Mr.Chun Vannak "
+            data-kh="កាថ្លែងសុន្ទរកថាបើកកម្មវិធីដោយ លោក ជុន វណ្ណ: នាយកសាលាបឋមសិក្សាស្រែព្រីង ខេត្តកំពត">
+            Opening Remark by school principle Mr.Chun Vannak
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">09:30AM - 09:40AM</td>
+        <td class="Program"
+            data-en="Speech by project manager Mr.Hong Sindy "
+            data-kh="មតិស្វាគមន៍និងសំណះសំណាលដោយ ​លោក ហុង សុីនឌី​ ប្រធានគណៈកម្មការរៀបចំកម្មវិធី">
+            Speech by project manager Mr.Hong Sindy
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">09:45AM - 10:25AM</td>
+        <td class="Program"
+            data-en="Plenary Sessions and Q&A"
+            data-kh="វគ្គបណ្តុះបណ្តាលខ្លី និង​ សំណួរចម្លើយ">
+            Plenary Sessions and Q&A
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">10:25AM - 10:35AM</td>
+        <td class="Program"
+            data-en="Closing Remarked by Lecturer Say Puthy"
+            data-kh="ការថ្លែងសុន្ទរកថាបិទកម្មវិធីដោយ​ សាស្ត្រាចារ្យ សាយ ពុទ្ធី គ្រូដឹកនាំ">
+            Closing Remark by Lecturer Say Puthy
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">10:35AM - 11:00AM</td>
+        <td class="Program"
+            data-en="Giving Gifts to Students"
+            data-kh="ការចែកអំណោយជូនសិស្សានុសិស្ស">
+            Giving Gifts to Students
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">11:00AM - 11:10AM</td>
+        <td class="Program"
+            data-en="Group Photos Session"
+            data-kh="ថតរូបអនុស្សាវរីយ៍">
+            Group Photos Session
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">11:30AM</td>
+        <td class="Program"
+            data-en="Leave for DoungTe"
+            data-kh="ចេញដំណើរទៅរមណីដ្នានដូងទេ">
+            Leave for DoungTe
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">12:30PM-02:30PM</td>
+        <td class="Program"
+            data-en="Have Lunch at DoungTe Restaurant"
+            data-kh="ទទួលទានអាហារថ្ងៃត្រង់នៅដូងទេរ">
+            Have Lunch at DoungTe Restaurant
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">03:10PM</td>
+        <td class="Program"
+            data-en="Arrived Kep (Kep Crab Market, Zipline Cafe) "
+            data-kh="ទៅលេងនៅខេត្តកែប(ផ្សារក្ដាមខេត្តកែប, កាហ្វេខ្សែររ៉ក)">
+            Arrived Kep (Kep Crab Market,Zipline Cafe)
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">04:30PM</td>
+        <td class="Program"
+            data-en="Departure from Kep to Phnom Penh"
+            data-kh="ចេញដំណើរត្រឡប់មករាជធានីភ្នំពេញ">
+            Departure from Kep to Phnom Penh
+        </td>
+    </tr>
+
+    <tr>
+        <td class="time">07:30PM</td>
+        <td class="Program"
+            data-en="Arrrived at Phnom Penh (Eden Garden)"
+            data-kh="មកដល់រាជធានីភ្នំពេញុ(អុីដិន ហ្កាដិន)">
+            Departure Back to Phnom Penh
+        </td>
+</tbody>
+
+</tbody>
+</table>
+<div class="map">
+    <h2 data-en="🚩Location" data-kh="🚩ទីតាំង">🚩Location</h2>
+    <footer class="footer">
+        <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d136604.00000000002!2d104.2702158!3d10.8232123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31084dc5f35f6519%3A0x1899ac453b876d59!2z4Z6f4Z-S4Z6a4Z-C4Z6W4Z-S4Z6a4Z644Z6E4Z-B4Z6F4Z-G4Zqj4Z6I4Z6F4Zaw4Z6D4Z-S4Z6a4Z-C!5e0!3m2!1sen!2skh!4v1700000000000"            referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+    </footer>
+</div>
+
+<script>
+function setLang(lang) {
+    document.querySelectorAll('[data-en]').forEach(el => {
+        el.textContent = el.getAttribute('data-' + lang);
+    });
+
+    if (lang === 'kh') {
+        document.body.classList.add('khmer');
+    } else {
+        document.body.classList.remove('khmer');
+    }
+}
+setLang('en');
+</script>
+
+</body>
+</html>
